@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="agent-md-audit">
-<title>agent-md-audit</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="agent-md-audit: Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.">
+<title>agent-md-audit: Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.</title>
 <defs>
   <linearGradient id="bgpjagentmdaudittr" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0e0a24"/><stop offset="1" stop-color="#1d1046"/>
@@ -24,7 +24,7 @@
 <text x="24" y="42" class="t" style="font-size:19px">✦ <tspan style="fill:#f3f0ff">agent-md-audit</tspan></text>
 <text x="396" y="40" class="s" text-anchor="end" style="fill:#d16bff">Python</text>
 <rect x="24" y="54" width="40" height="3" rx="1.5" fill="url(#acpjagentmdaudittr)"/>
-<text y="84" class="l"></text>
+<text y="84" class="l"><tspan x="24" dy="0">Offline linter for AGENTS.md and CLAUDE.md:</tspan><tspan x="24" dy="19">dead paths, renamed scripts, contradicting</tspan><tspan x="24" dy="19">rules, leaked keys, token bloat.</tspan></text>
 <circle cx="30" cy="149" r="5" fill="#ffd166"/><text x="42" y="153" class="s" style="fill:#ece8ff">Python</text><text x="140" y="153" class="s">★ 1</text><text x="190" y="153" class="s">⑂ 0</text>
 
 </svg>

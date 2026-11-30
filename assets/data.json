@@ -2577,7 +2577,7 @@
  "more": 15,
  "projects": [
   {
-   "description": "",
+   "description": "Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.",
    "forks": 0,
    "language": "Python",
    "repo": "agent-md-audit",
@@ -2585,7 +2585,7 @@
    "url": "https://github.com/shadow-lo/agent-md-audit"
   },
   {
-   "description": "",
+   "description": "Test any MCP server in one command: list tools, validate JSON schemas and smoke-call every tool.",
    "forks": 0,
    "language": "Python",
    "repo": "mcp-probe",
@@ -2593,7 +2593,7 @@
    "url": "https://github.com/shadow-lo/mcp-probe"
   },
   {
-   "description": "",
+   "description": "Fast offline linter for Agent Skills (SKILL.md): frontmatter, naming, descriptions and broken file links.",
    "forks": 0,
    "language": "Python",
    "repo": "skill-lint",
@@ -2605,5 +2605,5 @@
  "repos": 18,
  "stars": 20,
  "total": 77,
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
