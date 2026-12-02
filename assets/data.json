@@ -1,5 +1,5 @@
 {
- "commits_year": 46,
+ "commits_year": 44,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2023,7 +2023,7 @@
   "2025-07-11": 0,
   "2025-07-12": 0,
   "2025-07-13": 0,
-  "2025-07-14": 7,
+  "2025-07-14": 4,
   "2025-07-15": 8,
   "2025-07-16": 0,
   "2025-07-17": 0,
@@ -2514,7 +2514,7 @@
   "2026-11-14": 0,
   "2026-11-15": 0,
   "2026-11-16": 1,
-  "2026-11-17": 20,
+  "2026-11-17": 18,
   "2026-11-18": 0,
   "2026-11-19": 0,
   "2026-11-20": 3,
@@ -2561,10 +2561,10 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 42335,
+  "CSS": 38038,
   "Dart": 6070,
-  "HTML": 8452,
-  "JavaScript": 258541,
+  "HTML": 8062,
+  "JavaScript": 110609,
   "Kotlin": 49054,
   "NSIS": 33764,
   "PowerShell": 13385,
@@ -2574,7 +2574,7 @@
   "Svelte": 714792,
   "TypeScript": 502553
  },
- "more": 15,
+ "more": 14,
  "projects": [
   {
    "description": "Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.",
@@ -2602,8 +2602,8 @@
   }
  ],
  "prs": 0,
- "repos": 18,
- "stars": 20,
- "total": 77,
- "updated": "2026-12-01"
+ "repos": 17,
+ "stars": 18,
+ "total": 72,
+ "updated": "2026-12-02"
 }
