@@ -1,5 +1,5 @@
 {
- "commits_year": 44,
+ "commits_year": 85,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2529,9 +2529,9 @@
   "2026-11-29": 0,
   "2026-11-30": 0,
   "2026-12-01": 0,
-  "2026-12-02": 0,
-  "2026-12-03": 0,
-  "2026-12-04": 0,
+  "2026-12-02": 25,
+  "2026-12-03": 17,
+  "2026-12-04": 1,
   "2026-12-05": 0,
   "2026-12-06": 0,
   "2026-12-07": 0,
@@ -2561,49 +2561,49 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 38038,
+  "CSS": 67458,
   "Dart": 6070,
-  "HTML": 8062,
+  "HTML": 36461,
   "JavaScript": 110609,
   "Kotlin": 49054,
-  "NSIS": 33764,
+  "NSIS": 34153,
   "PowerShell": 13385,
   "Python": 709565,
-  "Rust": 1504739,
+  "Rust": 1818792,
   "Shell": 1044,
   "Svelte": 714792,
-  "TypeScript": 502553
+  "TypeScript": 564441
  },
- "more": 14,
+ "more": 16,
  "projects": [
+  {
+   "description": "PeerDesk s\u00fcr\u00fcmleri ve kurulum dosyalar\u0131",
+   "forks": 0,
+   "language": null,
+   "repo": "PeerDesk-releases",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/PeerDesk-releases"
+  },
+  {
+   "description": "",
+   "forks": 0,
+   "language": "Rust",
+   "repo": "PeerDesk",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/PeerDesk"
+  },
   {
    "description": "Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.",
    "forks": 0,
    "language": "Python",
    "repo": "agent-md-audit",
-   "stars": 0,
+   "stars": 1,
    "url": "https://github.com/shadow-lo/agent-md-audit"
-  },
-  {
-   "description": "Test any MCP server in one command: list tools, validate JSON schemas and smoke-call every tool.",
-   "forks": 0,
-   "language": "Python",
-   "repo": "mcp-probe",
-   "stars": 0,
-   "url": "https://github.com/shadow-lo/mcp-probe"
-  },
-  {
-   "description": "Fast offline linter for Agent Skills (SKILL.md): frontmatter, naming, descriptions and broken file links.",
-   "forks": 0,
-   "language": "Python",
-   "repo": "skill-lint",
-   "stars": 0,
-   "url": "https://github.com/shadow-lo/skill-lint"
   }
  ],
  "prs": 0,
- "repos": 17,
- "stars": 1,
- "total": 72,
- "updated": "2026-12-03"
+ "repos": 19,
+ "stars": 20,
+ "total": 115,
+ "updated": "2026-12-04"
 }

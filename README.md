@@ -19,10 +19,10 @@ I mostly code in **.NET (C#)**, **Dart** and **Python**, and lately I build smal
 
 <!-- projects:en:start -->
 <p>
-  <a href="https://github.com/shadow-lo/agent-md-audit"><img src="assets/generated/project-1-en.svg" alt="agent-md-audit: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo/mcp-probe"><img src="assets/generated/project-2-en.svg" alt="mcp-probe: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo/skill-lint"><img src="assets/generated/project-3-en.svg" alt="skill-lint: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-en.svg" alt="+14 more repos" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk-releases"><img src="assets/generated/project-1-en.svg" alt="PeerDesk-releases: repo" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-2-en.svg" alt="PeerDesk: Rust" width="49%"></a>
+  <a href="https://github.com/shadow-lo/agent-md-audit"><img src="assets/generated/project-3-en.svg" alt="agent-md-audit: Python" width="49%"></a>
+  <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-en.svg" alt="+16 more repos" width="49%"></a>
 </p>
 <!-- projects:en:end -->
 
@@ -46,10 +46,10 @@ I mostly code in **.NET (C#)**, **Dart** and **Python**, and lately I build smal
 
 <!-- projects:tr:start -->
 <p>
-  <a href="https://github.com/shadow-lo/agent-md-audit"><img src="assets/generated/project-1-tr.svg" alt="agent-md-audit: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo/mcp-probe"><img src="assets/generated/project-2-tr.svg" alt="mcp-probe: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo/skill-lint"><img src="assets/generated/project-3-tr.svg" alt="skill-lint: Python" width="49%"></a>
-  <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-tr.svg" alt="+14 repo daha" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk-releases"><img src="assets/generated/project-1-tr.svg" alt="PeerDesk-releases: repo" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-2-tr.svg" alt="PeerDesk: Rust" width="49%"></a>
+  <a href="https://github.com/shadow-lo/agent-md-audit"><img src="assets/generated/project-3-tr.svg" alt="agent-md-audit: Python" width="49%"></a>
+  <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-tr.svg" alt="+16 repo daha" width="49%"></a>
 </p>
 <!-- projects:tr:end -->
 
