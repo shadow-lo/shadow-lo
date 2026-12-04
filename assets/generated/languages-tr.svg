@@ -24,12 +24,12 @@
 <rect x="28" y="52" width="46" height="3" rx="1.5" fill="url(#aclgtr)"/>
 <clipPath id="barcliptr"><rect x="28" y="72" width="584" height="12" rx="6"/></clipPath>
 <g clip-path="url(#barcliptr)"><rect x="28" y="72" width="584" height="12" fill="#3b2a78"/>
-<rect x="28.0" y="72" width="266.5" height="12" fill="#ffb199"/>
-<rect x="294.5" y="72" width="104.7" height="12" fill="#d16bff"/>
-<rect x="399.2" y="72" width="104.0" height="12" fill="#ffd166"/>
-<rect x="503.2" y="72" width="82.7" height="12" fill="#3b82f6"/>
-<rect x="585.9" y="72" width="16.2" height="12" fill="#f7df1e"/>
-<rect x="602.1" y="72" width="9.9" height="12" fill="#c084fc"/>
+<rect x="28.0" y="72" width="266.4" height="12" fill="#ffb199"/>
+<rect x="294.4" y="72" width="104.7" height="12" fill="#d16bff"/>
+<rect x="399.1" y="72" width="103.9" height="12" fill="#ffd166"/>
+<rect x="503.0" y="72" width="82.9" height="12" fill="#3b82f6"/>
+<rect x="585.8" y="72" width="16.2" height="12" fill="#f7df1e"/>
+<rect x="602.0" y="72" width="10.0" height="12" fill="#c084fc"/>
 </g>
 <g class="fade" style="animation-delay:0ms"><circle cx="35" cy="112" r="5" fill="#ffb199"/><text x="48" y="116" class="l" style="fill:#ece8ff">Rust<tspan dx="8" style="font-size:11px;fill:#a59bd0">45.6%</tspan></text></g>
 <g class="fade" style="animation-delay:100ms"><circle cx="235" cy="112" r="5" fill="#d16bff"/><text x="248" y="116" class="l" style="fill:#ece8ff">Svelte<tspan dx="8" style="font-size:11px;fill:#a59bd0">17.9%</tspan></text></g>
