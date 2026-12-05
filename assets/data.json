@@ -1,5 +1,5 @@
 {
- "commits_year": 90,
+ "commits_year": 91,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2532,7 +2532,7 @@
   "2026-12-02": 25,
   "2026-12-03": 17,
   "2026-12-04": 6,
-  "2026-12-05": 0,
+  "2026-12-05": 1,
   "2026-12-06": 0,
   "2026-12-07": 0,
   "2026-12-08": 0,
@@ -2577,20 +2577,20 @@
  "more": 16,
  "projects": [
   {
-   "description": "PeerDesk s\u00fcr\u00fcmleri ve kurulum dosyalar\u0131",
-   "forks": 0,
-   "language": null,
-   "repo": "PeerDesk-releases",
-   "stars": 1,
-   "url": "https://github.com/shadow-lo/PeerDesk-releases"
-  },
-  {
-   "description": "",
+   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
    "forks": 1,
    "language": "Rust",
    "repo": "PeerDesk",
    "stars": 2,
    "url": "https://github.com/shadow-lo/PeerDesk"
+  },
+  {
+   "description": "Download PeerDesk: installers and release notes for the open-source peer-to-peer remote desktop.",
+   "forks": 0,
+   "language": null,
+   "repo": "PeerDesk-releases",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/PeerDesk-releases"
   },
   {
    "description": "Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.",
@@ -2604,6 +2604,6 @@
  "prs": 0,
  "repos": 19,
  "stars": 21,
- "total": 120,
+ "total": 121,
  "updated": "2026-12-05"
 }
