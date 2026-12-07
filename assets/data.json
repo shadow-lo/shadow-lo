@@ -1,5 +1,5 @@
 {
- "commits_year": 91,
+ "commits_year": 94,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2534,7 +2534,7 @@
   "2026-12-04": 6,
   "2026-12-05": 1,
   "2026-12-06": 0,
-  "2026-12-07": 0,
+  "2026-12-07": 3,
   "2026-12-08": 0,
   "2026-12-09": 0,
   "2026-12-10": 0,
@@ -2577,33 +2577,33 @@
  "more": 16,
  "projects": [
   {
+   "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
+   "forks": 0,
+   "language": "Rust",
+   "repo": "zodyvel",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/zodyvel"
+  },
+  {
+   "description": "Windows installers and release notes for Zodyvel: a self-updating, lightweight island for your AI agents.",
+   "forks": 0,
+   "language": null,
+   "repo": "zodyvel-releases",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/zodyvel-releases"
+  },
+  {
    "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
    "forks": 1,
    "language": "Rust",
    "repo": "PeerDesk",
    "stars": 2,
    "url": "https://github.com/shadow-lo/PeerDesk"
-  },
-  {
-   "description": "Download PeerDesk: installers and release notes for the open-source peer-to-peer remote desktop.",
-   "forks": 0,
-   "language": null,
-   "repo": "PeerDesk-releases",
-   "stars": 1,
-   "url": "https://github.com/shadow-lo/PeerDesk-releases"
-  },
-  {
-   "description": "Offline linter for AGENTS.md and CLAUDE.md: dead paths, renamed scripts, contradicting rules, leaked keys, token bloat.",
-   "forks": 0,
-   "language": "Python",
-   "repo": "agent-md-audit",
-   "stars": 1,
-   "url": "https://github.com/shadow-lo/agent-md-audit"
   }
  ],
  "prs": 0,
  "repos": 19,
  "stars": 21,
- "total": 121,
+ "total": 124,
  "updated": "2026-12-07"
 }
