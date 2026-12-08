@@ -1,5 +1,5 @@
 {
- "commits_year": 94,
+ "commits_year": 76,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2023,8 +2023,8 @@
   "2025-07-11": 0,
   "2025-07-12": 0,
   "2025-07-13": 0,
-  "2025-07-14": 4,
-  "2025-07-15": 8,
+  "2025-07-14": 0,
+  "2025-07-15": 4,
   "2025-07-16": 0,
   "2025-07-17": 0,
   "2025-07-18": 0,
@@ -2470,7 +2470,7 @@
   "2026-10-01": 0,
   "2026-10-02": 0,
   "2026-10-03": 0,
-  "2026-10-04": 2,
+  "2026-10-04": 0,
   "2026-10-05": 0,
   "2026-10-06": 0,
   "2026-10-07": 0,
@@ -2514,13 +2514,13 @@
   "2026-11-14": 0,
   "2026-11-15": 0,
   "2026-11-16": 1,
-  "2026-11-17": 18,
+  "2026-11-17": 10,
   "2026-11-18": 0,
   "2026-11-19": 0,
-  "2026-11-20": 3,
-  "2026-11-21": 25,
+  "2026-11-20": 1,
+  "2026-11-21": 4,
   "2026-11-22": 0,
-  "2026-11-23": 8,
+  "2026-11-23": 6,
   "2026-11-24": 0,
   "2026-11-25": 0,
   "2026-11-26": 0,
@@ -2535,7 +2535,7 @@
   "2026-12-05": 1,
   "2026-12-06": 0,
   "2026-12-07": 3,
-  "2026-12-08": 0,
+  "2026-12-08": 10,
   "2026-12-09": 0,
   "2026-12-10": 0,
   "2026-12-11": 0,
@@ -2561,36 +2561,35 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 69522,
-  "Dart": 6070,
-  "HTML": 38606,
-  "JavaScript": 110609,
+  "CSS": 58146,
+  "HTML": 33147,
+  "JavaScript": 20367,
   "Kotlin": 49054,
-  "NSIS": 34153,
+  "NSIS": 34945,
   "PowerShell": 13385,
-  "Python": 709565,
-  "Rust": 1834305,
+  "Python": 340619,
+  "Rust": 1866333,
   "Shell": 1044,
   "Svelte": 714792,
-  "TypeScript": 570843
+  "TypeScript": 552702
  },
- "more": 16,
+ "more": 7,
  "projects": [
   {
-   "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
+   "description": "Small offline developer tools in one install: git history summaries, .env checks and LLM token budgets. Zero dependencies, MIT.",
    "forks": 0,
-   "language": "Rust",
-   "repo": "zodyvel",
-   "stars": 1,
-   "url": "https://github.com/shadow-lo/zodyvel"
+   "language": "Python",
+   "repo": "dev-cli",
+   "stars": 0,
+   "url": "https://github.com/shadow-lo/dev-cli"
   },
   {
-   "description": "Windows installers and release notes for Zodyvel: a self-updating, lightweight island for your AI agents.",
+   "description": "Download PeerDesk: installers and release notes for the open-source peer-to-peer remote desktop.",
    "forks": 0,
    "language": null,
-   "repo": "zodyvel-releases",
+   "repo": "PeerDesk-releases",
    "stars": 1,
-   "url": "https://github.com/shadow-lo/zodyvel-releases"
+   "url": "https://github.com/shadow-lo/PeerDesk-releases"
   },
   {
    "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
@@ -2602,8 +2601,8 @@
   }
  ],
  "prs": 0,
- "repos": 19,
- "stars": 21,
- "total": 124,
+ "repos": 10,
+ "stars": 10,
+ "total": 91,
  "updated": "2026-12-08"
 }
