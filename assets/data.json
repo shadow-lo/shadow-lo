@@ -1,5 +1,5 @@
 {
- "commits_year": 77,
+ "commits_year": 78,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2537,7 +2537,7 @@
   "2026-12-07": 3,
   "2026-12-08": 10,
   "2026-12-09": 1,
-  "2026-12-10": 0,
+  "2026-12-10": 1,
   "2026-12-11": 0,
   "2026-12-12": 0,
   "2026-12-13": 0,
@@ -2576,20 +2576,20 @@
  "more": 7,
  "projects": [
   {
-   "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
-   "forks": 0,
-   "language": "Rust",
-   "repo": "zodyvel",
-   "stars": 1,
-   "url": "https://github.com/shadow-lo/zodyvel"
-  },
-  {
    "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
    "forks": 1,
    "language": "Rust",
    "repo": "PeerDesk",
    "stars": 2,
    "url": "https://github.com/shadow-lo/PeerDesk"
+  },
+  {
+   "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
+   "forks": 0,
+   "language": "Rust",
+   "repo": "zodyvel",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/zodyvel"
   },
   {
    "description": "Small offline developer tools in one install: git history summaries, .env checks and LLM token budgets. Zero dependencies, MIT.",
@@ -2603,6 +2603,6 @@
  "prs": 0,
  "repos": 10,
  "stars": 10,
- "total": 92,
+ "total": 93,
  "updated": "2026-12-10"
 }
