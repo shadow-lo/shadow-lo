@@ -1,5 +1,5 @@
 {
- "commits_year": 78,
+ "commits_year": 81,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2538,7 +2538,7 @@
   "2026-12-08": 10,
   "2026-12-09": 1,
   "2026-12-10": 1,
-  "2026-12-11": 0,
+  "2026-12-11": 3,
   "2026-12-12": 0,
   "2026-12-13": 0,
   "2026-12-14": 0,
@@ -2561,20 +2561,28 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 82732,
-  "HTML": 56537,
-  "JavaScript": 24075,
+  "CSS": 83380,
+  "HTML": 57795,
+  "JavaScript": 24788,
   "Kotlin": 49054,
   "NSIS": 34945,
   "PowerShell": 13385,
   "Python": 340619,
-  "Rust": 1866333,
+  "Rust": 1875337,
   "Shell": 1044,
   "Svelte": 714792,
-  "TypeScript": 552702
+  "TypeScript": 591275
  },
  "more": 7,
  "projects": [
+  {
+   "description": "Download PeerDesk: installers and release notes for the open-source peer-to-peer remote desktop.",
+   "forks": 0,
+   "language": null,
+   "repo": "PeerDesk-releases",
+   "stars": 1,
+   "url": "https://github.com/shadow-lo/PeerDesk-releases"
+  },
   {
    "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
    "forks": 1,
@@ -2590,19 +2598,11 @@
    "repo": "zodyvel",
    "stars": 1,
    "url": "https://github.com/shadow-lo/zodyvel"
-  },
-  {
-   "description": "Small offline developer tools in one install: git history summaries, .env checks and LLM token budgets. Zero dependencies, MIT.",
-   "forks": 0,
-   "language": "Python",
-   "repo": "dev-cli",
-   "stars": 0,
-   "url": "https://github.com/shadow-lo/dev-cli"
   }
  ],
  "prs": 0,
  "repos": 10,
  "stars": 10,
- "total": 93,
- "updated": "2026-12-10"
+ "total": 96,
+ "updated": "2026-12-11"
 }
