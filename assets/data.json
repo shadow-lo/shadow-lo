@@ -1,5 +1,5 @@
 {
- "commits_year": 96,
+ "commits_year": 97,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2544,7 +2544,7 @@
   "2026-12-14": 0,
   "2026-12-15": 0,
   "2026-12-16": 0,
-  "2026-12-17": 4,
+  "2026-12-17": 5,
   "2026-12-18": 0,
   "2026-12-19": 0,
   "2026-12-20": 0,
@@ -2562,27 +2562,19 @@
  },
  "langs": {
   "CSS": 92749,
-  "HTML": 65332,
+  "HTML": 64903,
   "JavaScript": 25117,
   "Kotlin": 49054,
   "NSIS": 34945,
   "PowerShell": 13385,
   "Python": 340619,
-  "Rust": 2042032,
+  "Rust": 1983689,
   "Shell": 1044,
   "Svelte": 714792,
-  "TypeScript": 648831
+  "TypeScript": 644587
  },
  "more": 7,
  "projects": [
-  {
-   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
-   "forks": 1,
-   "language": "Rust",
-   "repo": "PeerDesk",
-   "stars": 3,
-   "url": "https://github.com/shadow-lo/PeerDesk"
-  },
   {
    "description": "Download PeerDesk: installers and release notes for the open-source peer-to-peer remote desktop.",
    "forks": 0,
@@ -2590,6 +2582,14 @@
    "repo": "PeerDesk-releases",
    "stars": 1,
    "url": "https://github.com/shadow-lo/PeerDesk-releases"
+  },
+  {
+   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
+   "forks": 1,
+   "language": "Rust",
+   "repo": "PeerDesk",
+   "stars": 3,
+   "url": "https://github.com/shadow-lo/PeerDesk"
   },
   {
    "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
@@ -2603,6 +2603,6 @@
  "prs": 0,
  "repos": 10,
  "stars": 11,
- "total": 111,
+ "total": 112,
  "updated": "2026-12-17"
 }
