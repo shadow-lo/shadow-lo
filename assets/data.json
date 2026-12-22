@@ -2561,24 +2561,24 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 97555,
-  "HTML": 65673,
+  "CSS": 96996,
+  "HTML": 66020,
   "JavaScript": 25091,
   "Kotlin": 49054,
   "NSIS": 34945,
   "PowerShell": 13385,
   "Python": 340619,
-  "Rust": 2020881,
+  "Rust": 2062838,
   "Shell": 1044,
   "Svelte": 714792,
-  "TypeScript": 1007410
+  "TypeScript": 1025805
  },
  "more": 7,
  "projects": [
   {
    "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
    "forks": 1,
-   "language": "TypeScript",
+   "language": "Rust",
    "repo": "PeerDesk",
    "stars": 3,
    "url": "https://github.com/shadow-lo/PeerDesk"

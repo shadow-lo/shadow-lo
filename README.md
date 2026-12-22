@@ -19,7 +19,7 @@ I mostly code in **.NET (C#)**, **Dart** and **Python**, and lately I build smal
 
 <!-- projects:en:start -->
 <p>
-  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-1-en.svg" alt="PeerDesk: TypeScript" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-1-en.svg" alt="PeerDesk: Rust" width="49%"></a>
   <a href="https://github.com/shadow-lo/zodyvel"><img src="assets/generated/project-2-en.svg" alt="zodyvel: Rust" width="49%"></a>
   <a href="https://github.com/shadow-lo/zodyvel-releases"><img src="assets/generated/project-3-en.svg" alt="zodyvel-releases: repo" width="49%"></a>
   <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-en.svg" alt="+7 more repos" width="49%"></a>
@@ -46,7 +46,7 @@ I mostly code in **.NET (C#)**, **Dart** and **Python**, and lately I build smal
 
 <!-- projects:tr:start -->
 <p>
-  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-1-tr.svg" alt="PeerDesk: TypeScript" width="49%"></a>
+  <a href="https://github.com/shadow-lo/PeerDesk"><img src="assets/generated/project-1-tr.svg" alt="PeerDesk: Rust" width="49%"></a>
   <a href="https://github.com/shadow-lo/zodyvel"><img src="assets/generated/project-2-tr.svg" alt="zodyvel: Rust" width="49%"></a>
   <a href="https://github.com/shadow-lo/zodyvel-releases"><img src="assets/generated/project-3-tr.svg" alt="zodyvel-releases: repo" width="49%"></a>
   <a href="https://github.com/shadow-lo?tab=repositories"><img src="assets/generated/project-more-tr.svg" alt="+7 repo daha" width="49%"></a>

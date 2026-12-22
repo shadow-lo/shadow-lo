@@ -22,9 +22,9 @@
 <circle cx="380" cy="22" r="1.2" fill="#f3f0ff" opacity="0.7"/><circle cx="330" cy="40" r="0.8" fill="#f3f0ff" opacity="0.5"/><circle cx="270" cy="18" r="1" fill="#f3f0ff" opacity="0.4"/><circle cx="360" cy="146" r="0.8" fill="#f3f0ff" opacity="0.35"/><circle cx="40" cy="154" r="0.9" fill="#f3f0ff" opacity="0.3"/>
 
 <text x="24" y="42" class="t" style="font-size:19px">✦ <tspan style="fill:#f3f0ff">PeerDesk</tspan></text>
-<text x="396" y="40" class="s" text-anchor="end" style="fill:#d16bff">TypeScript</text>
+<text x="396" y="40" class="s" text-anchor="end" style="fill:#d16bff">Rust</text>
 <rect x="24" y="54" width="40" height="3" rx="1.5" fill="url(#acpjPeerDesktr)"/>
 <text y="84" class="l"><tspan x="24" dy="0">Open-source peer-to-peer remote desktop for</tspan><tspan x="24" dy="19">Windows. End-to-end encrypted, no accounts, no</tspan><tspan x="24" dy="19">central server; your IP stays hidden until you</tspan></text>
-<circle cx="30" cy="149" r="5" fill="#3b82f6"/><text x="42" y="153" class="s" style="fill:#ece8ff">TypeScript</text><text x="140" y="153" class="s">★ 3</text><text x="190" y="153" class="s">⑂ 1</text>
+<circle cx="30" cy="149" r="5" fill="#ffb199"/><text x="42" y="153" class="s" style="fill:#ece8ff">Rust</text><text x="140" y="153" class="s">★ 3</text><text x="190" y="153" class="s">⑂ 1</text>
 
 </svg>
