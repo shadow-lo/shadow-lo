@@ -1,5 +1,5 @@
 {
- "commits_year": 101,
+ "commits_year": 105,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2550,7 +2550,7 @@
   "2026-12-20": 2,
   "2026-12-21": 0,
   "2026-12-22": 1,
-  "2026-12-23": 0,
+  "2026-12-23": 4,
   "2026-12-24": 0,
   "2026-12-25": 0,
   "2026-12-26": 0,
@@ -2561,28 +2561,20 @@
   "2026-12-31": 0
  },
  "langs": {
-  "CSS": 96996,
-  "HTML": 66020,
-  "JavaScript": 25091,
-  "Kotlin": 49054,
-  "NSIS": 34945,
-  "PowerShell": 13385,
+  "CSS": 119715,
+  "HTML": 69594,
+  "JavaScript": 32278,
+  "Kotlin": 166414,
+  "NSIS": 36633,
+  "PowerShell": 18819,
   "Python": 340619,
-  "Rust": 2062838,
+  "Rust": 3527446,
   "Shell": 1044,
-  "Svelte": 714792,
-  "TypeScript": 1025805
+  "Svelte": 1418944,
+  "TypeScript": 1857016
  },
  "more": 7,
  "projects": [
-  {
-   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
-   "forks": 1,
-   "language": "Rust",
-   "repo": "PeerDesk",
-   "stars": 3,
-   "url": "https://github.com/shadow-lo/PeerDesk"
-  },
   {
    "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
    "forks": 0,
@@ -2598,11 +2590,19 @@
    "repo": "zodyvel-releases",
    "stars": 1,
    "url": "https://github.com/shadow-lo/zodyvel-releases"
+  },
+  {
+   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
+   "forks": 1,
+   "language": "Rust",
+   "repo": "PeerDesk",
+   "stars": 3,
+   "url": "https://github.com/shadow-lo/PeerDesk"
   }
  ],
  "prs": 0,
  "repos": 10,
  "stars": 11,
- "total": 116,
- "updated": "2026-12-22"
+ "total": 120,
+ "updated": "2026-12-23"
 }
