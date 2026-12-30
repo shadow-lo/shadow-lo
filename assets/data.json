@@ -1,5 +1,5 @@
 {
- "commits_year": 113,
+ "commits_year": 118,
  "created": "2020-07-13",
  "days": {
   "2020-01-01": 0,
@@ -2508,13 +2508,13 @@
   "2026-11-08": 0,
   "2026-11-09": 0,
   "2026-11-10": 1,
-  "2026-11-11": 1,
+  "2026-11-11": 2,
   "2026-11-12": 0,
   "2026-11-13": 0,
   "2026-11-14": 0,
   "2026-11-15": 0,
   "2026-11-16": 1,
-  "2026-11-17": 10,
+  "2026-11-17": 11,
   "2026-11-18": 0,
   "2026-11-19": 0,
   "2026-11-20": 1,
@@ -2534,7 +2534,7 @@
   "2026-12-04": 6,
   "2026-12-05": 1,
   "2026-12-06": 0,
-  "2026-12-07": 3,
+  "2026-12-07": 4,
   "2026-12-08": 10,
   "2026-12-09": 1,
   "2026-12-10": 1,
@@ -2550,38 +2550,38 @@
   "2026-12-20": 2,
   "2026-12-21": 0,
   "2026-12-22": 1,
-  "2026-12-23": 4,
+  "2026-12-23": 5,
   "2026-12-24": 1,
   "2026-12-25": 2,
   "2026-12-26": 3,
   "2026-12-27": 0,
   "2026-12-28": 1,
   "2026-12-29": 1,
-  "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-30": 1,
+  "2026-12-31": 1
  },
  "langs": {
-  "CSS": 158963,
-  "HTML": 74329,
-  "JavaScript": 32345,
+  "CSS": 187049,
+  "HTML": 74634,
+  "JavaScript": 94234,
   "Kotlin": 166414,
   "NSIS": 37093,
   "PowerShell": 18819,
   "Python": 340619,
-  "Rust": 4337286,
+  "Rust": 4677189,
   "Shell": 1044,
-  "Svelte": 1615132,
-  "TypeScript": 2264722
+  "Svelte": 1788462,
+  "TypeScript": 2564883
  },
- "more": 7,
+ "more": 8,
  "projects": [
   {
-   "description": "Open-source peer-to-peer remote desktop for Windows. End-to-end encrypted, no accounts, no central server; your IP stays hidden until you approve.",
-   "forks": 1,
-   "language": "Rust",
-   "repo": "PeerDesk",
-   "stars": 4,
-   "url": "https://github.com/shadow-lo/PeerDesk"
+   "description": "",
+   "forks": 0,
+   "language": null,
+   "repo": "Mouse-Twist",
+   "stars": 0,
+   "url": "https://github.com/shadow-lo/Mouse-Twist"
   },
   {
    "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
@@ -2601,8 +2601,8 @@
   }
  ],
  "prs": 0,
- "repos": 10,
+ "repos": 11,
  "stars": 12,
- "total": 128,
+ "total": 134,
  "updated": "2026-12-30"
 }
