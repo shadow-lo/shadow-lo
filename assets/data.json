@@ -2561,28 +2561,20 @@
   "2026-12-31": 3
  },
  "langs": {
-  "CSS": 187049,
+  "CSS": 187163,
   "HTML": 74634,
   "JavaScript": 94234,
   "Kotlin": 166414,
   "NSIS": 37093,
   "PowerShell": 18819,
   "Python": 340619,
-  "Rust": 5106077,
+  "Rust": 5268631,
   "Shell": 1044,
-  "Svelte": 1788462,
-  "TypeScript": 2564883
+  "Svelte": 1882968,
+  "TypeScript": 2685994
  },
  "more": 8,
  "projects": [
-  {
-   "description": "",
-   "forks": 0,
-   "language": "Rust",
-   "repo": "Mouse-Twist",
-   "stars": 0,
-   "url": "https://github.com/shadow-lo/Mouse-Twist"
-  },
   {
    "description": "A tiny island on top of your Windows screen: AI agent status and approvals, music, system load, and Zody, a friendly assistant that runs jobs on your OK. Tauri 2 + Rust + Svelte, MIT.",
    "forks": 0,
@@ -2590,6 +2582,14 @@
    "repo": "zodyvel",
    "stars": 1,
    "url": "https://github.com/shadow-lo/zodyvel"
+  },
+  {
+   "description": "",
+   "forks": 0,
+   "language": "Rust",
+   "repo": "Mouse-Twist",
+   "stars": 0,
+   "url": "https://github.com/shadow-lo/Mouse-Twist"
   },
   {
    "description": "Windows installers and release notes for Zodyvel: a self-updating, lightweight island for your AI agents.",
